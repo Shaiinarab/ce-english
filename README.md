@@ -8,11 +8,11 @@ A Persian-first, mobile-friendly static learning companion for practical English
 
 ## Features
 
-- Eight-week roadmap with daily tasks, vocabulary, four language skills and mini-projects.
+- Self-paced modular roadmap with practical tasks, vocabulary, four language skills and mini-projects.
 - Onboarding for self-reported level and available study time.
-- Daily 90-minute study structure and focus timer.
+- Optional focus timer and adjustable practice sessions.
 - Searchable technical vocabulary and practical writing tasks.
-- Local progress dashboard, weekly completion and JSON backup/export.
+- Local progress dashboard, module completion and JSON backup/export.
 - RTL Persian interface, responsive layout and light/dark theme.
 
 ## Local development
@@ -36,7 +36,7 @@ Vite uses the GitHub Pages project base `/ce-english/`. Keep this base path unle
 
 ## Curriculum content
 
-- `src/data/weeks.json`: weekly outcomes, technical topics, four-skill tasks, vocabulary and daily plan.
+- `src/data/weeks.json`: ordered learning modules, technical topics, four-skill tasks, vocabulary and practice ideas (the filename is retained for compatibility).
 - Add vocabulary to each week's `vocab` array; the vocabulary library is generated from that data.
 - Prefer authentic documentation, reproducible tasks and student-created artifacts over grammar worksheets without technical context.
 
@@ -52,15 +52,15 @@ The workflow at `.github/workflows/deploy.yml` builds on pushes to `main` and de
 
 ## Learning model
 
-Eight weeks is a scaffold, not a guarantee of proficiency. Learners with 30 minutes per day should complete one skill task and a short vocabulary review, spreading each weekly unit across two weeks. At 60–120 minutes, follow the suggested daily rotation and complete the weekly artifact.
+Progress is self-paced. Choose one module at a time, adjust practice frequency to your availability, and move forward when you can demonstrate the module outcome. There is no weekly deadline or fixed completion period.
 
 ## Privacy and limitations
 
-Learner progress is stored in browser `localStorage`; no account or backend is used. Clearing browser data removes local progress, so export a JSON backup periodically. The onboarding level is self-reported, not a validated placement test. Listening tasks use learner-selected free videos; no copyrighted media is bundled. HTMX 4.0.0 is pinned as a dependency for future progressive enhancement; current interactions use native browser APIs to keep GitHub Pages independent of a server.
+Learner progress is stored in browser `localStorage`; no account or backend is used. Clearing browser data removes local progress, so export a JSON backup periodically. The onboarding level is self-reported, not a validated placement test. Listening tasks use learner-selected free videos; no copyrighted media is bundled. HTMX 4.0.2 is pinned as a dependency for future progressive enhancement; current interactions use native browser APIs to keep GitHub Pages independent of a server.
 
 ## فارسی: شروع سریع
 
-۱. سطح فعلی و زمان روزانه‌تان را انتخاب کنید. ۲. از هفته اول نقشه راه شروع کنید. ۳. فعالیت‌ها را علامت بزنید؛ پیشرفت روی همین مرورگر ذخیره می‌شود. ۴. در پایان هر هفته خروجی کوچک خود را در GitHub منتشر کنید. اگر فقط روزی ۳۰ دقیقه وقت دارید، هر هفته را طی دو هفته انجام دهید. برای نگهداری پیشرفت، از داشبورد فایل JSON پشتیبان بگیرید.
+۱. سطح فعلی و زمان قابل‌تعهدتان را انتخاب کنید. ۲. ماژول مناسب را شروع کنید. ۳. فعالیت‌ها را علامت بزنید؛ پیشرفت روی همین مرورگر ذخیره می‌شود. ۴. پس از ساخت خروجی، آن را در GitHub مستند کنید و با بازخورد به ماژول بعدی بروید. برای نگهداری پیشرفت، از داشبورد فایل JSON پشتیبان بگیرید.
 
 ## License
 
